@@ -1,0 +1,29 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "github>bigolu/renovate//presets/base.json"
+  ],
+  "automerge": false,
+  "packageRules": [
+    {
+      "matchManagers": [
+        "nix"
+      ],
+      "postUpgradeTasks": {
+        "commands": [
+          "./tasks/add-go-version-to-go-mod.bash"
+        ]
+      }
+    },
+    {
+      // I'll use the version of Go that nixpkgs has
+      "matchDatasources": [
+        "golang-version"
+      ],
+      "matchDepNames": [
+        "go"
+      ],
+      "enabled": false
+    }
+  ]
+}
