@@ -29,7 +29,7 @@
             (import ./nix/outputs/checks/bundler-rootless.nix {inherit system inputs;})
             {};
 
-        bundlers.rootless = 
+        bundlers.default = 
           inputs.nixpkgs.legacyPackages.${system}.callPackage
             ./nix/outputs/bundlers/rootless.nix
             { inherit (inputs.gomod2nix.legacyPackages.${system}) buildGoApplication; };
