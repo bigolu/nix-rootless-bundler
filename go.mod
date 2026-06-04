@@ -1,4 +1,4 @@
-module github.com/bigolu/gozip
+module github.com/bigolu/nix-rootless-bundler
 
 go 1.25.0
 

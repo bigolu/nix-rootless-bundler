@@ -6,7 +6,7 @@ import (
 	"io"
 	"os"
 
-	"github.com/bigolu/gozip"
+	"github.com/bigolu/nix-rootless-bundler"
 )
 
 func main() {

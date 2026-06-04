@@ -28,7 +28,6 @@ tools:
     lint-ignore-exit-code: true
     # dependencies: jq
     lint-command: |
-      cd gozip
       staticcheck -f json ${INPUT} |
         jq \
           --raw-output \
