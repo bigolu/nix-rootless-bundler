@@ -22,6 +22,10 @@
       })
     ];
 
+    packages = [
+      inputs.gomod2nix.packages.${system}.default
+    ];
+
     startup = {
       repl-overlay.text = ''
         export NIX_CONFIG="
