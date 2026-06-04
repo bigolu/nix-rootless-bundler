@@ -12,6 +12,7 @@
         markdownlint-cli2
         statix
         go-tools
+        jq
       ];
     }
   ];
